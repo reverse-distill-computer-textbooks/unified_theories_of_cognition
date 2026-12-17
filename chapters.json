@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1. Integrating explanations of cognition",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2. From goals to a running system",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3. Cognitive mechanisms at different time scales",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4. Rules, choices and learned shortcuts",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5. What speeded actions reveal",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6. How learning changes skill and recall",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7. How goal-directed reasoning unfolds",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8. Where a unified account still has to earn its scope",
+    "file": "docs/08.md"
+  }
+]
